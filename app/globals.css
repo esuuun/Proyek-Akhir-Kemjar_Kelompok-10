@@ -10,6 +10,12 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+
+  --color-netlab-dark: #0f172a;
+  --color-netlab-primary: #0ea5e9;
+  --color-netlab-accent: #10b981;
+  --color-netlab-danger: #ef4444;
+  --color-netlab-surface: #1e293b;
 }
 
 @media (prefers-color-scheme: dark) {
